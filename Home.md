@@ -1,1 +1,2 @@
-#    Welcome to the Kount Addroid SDK Wiki!
+#    Welcome to the Kount Android SDK Wiki!  
+The Device Collector SDK Android provides a java jar file which can be used to perform Device Collection interaction with Kount for native Android applications. The SDK includes a collection of development tools that allow you to build your own customized applications in order to submit information to the Risk Inquiry System (RIS) server. Additional information regarding SDKs can be found in the RIS Software Development Kit Guide.
