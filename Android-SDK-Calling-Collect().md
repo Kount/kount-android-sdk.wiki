@@ -12,5 +12,5 @@ The collect() method should only be called once per session ID (transaction). NO
  
 See the Reference Implementation for code examples on both Fragment and non-Fragment style implementations.
  
-**The Source for the Example**  
+##    The Source for the Example  
 See the Reference Implementation for code examples on both Fragment and non-Fragment style implementations.
