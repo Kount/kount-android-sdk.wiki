@@ -13,13 +13,13 @@ The `<uses-permission>` elements must be children of the `<manifest>` element.
 NOTE: A minimum requirement is what is required to run the software successfully.
  
 *    To collect Geo Location and Device ID information (which is on by default), request the following permissions in the manifest:  
-    `<manifest ...>`
-              `<!-- This is will enhance the device ID -->`
-             `<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`
-     `<!-- pick one of these two for Geo Location (FINE is preferred) -->`    
-       `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />`
-       `<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />`
-    `</manifest>` 
+    `<manifest ...>`  
+              `<!-- This is will enhance the device ID -->`  
+             `<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`  
+     `<!-- pick one of these two for Geo Location (FINE is preferred) -->`  
+       `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />`  
+       `<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />`  
+    `</manifest>`  
 
 In order to use this SDK, the newest version of the mobile application must be downloaded. Although it is not required to activate the location service, it is highly recommended. This does not involve the actual usage of the location services. If a user turns their GPS or other Location Services off, the Android SDK will just note that the Location Service was not available.
  
