@@ -11,4 +11,6 @@
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Error Codes</strong></a><br>
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implement the SDK Inside Your Application</strong></a><br>
 <a href="https://github.com/Kount/kount-android-sdk/wiki/Android-SDK-Minimum-Requirements">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Minimum Requirements</strong></a><br><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Referencing Documentation</strong></a><br><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When to Call the SDK Methods</strong></a><br>         
+<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Minimum Requirements</strong></a><br><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Referencing Documentation</strong></a><br>
+<a href="https://github.com/Kount/kount-android-sdk/wiki/When-to-Call-the-SDK:-Methods">
+<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When to Call the SDK Methods</strong></a><br>         
