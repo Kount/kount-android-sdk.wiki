@@ -1,6 +1,6 @@
 The following information will assist you in acquiring, adding, and and configuring the SDK in a project.
  
-**Adding the SDK in a Project** 
+##    Adding the SDK in a Project 
  
 To use the Device Collector with native Android applications, perform the following steps:
  
